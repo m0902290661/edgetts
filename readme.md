@@ -48,20 +48,3 @@ python3 index.py
 ### 3. 輸出位置
 
 預設會將生成的 MP3 檔案儲存至使用者的 **`Downloads`（下載項目）** 資料夾，也可在介面中點擊「選擇位置」自訂路徑。
-
-## 打包為 macOS 應用程式 (.app / .dmg)
-
-```bash
-# 安裝 PyInstaller
-pip install pyinstaller
-
-# 打包成帶有圖示的 .app
-pyinstaller --windowed --onedir --name "EdgeTTS" --icon "app.icns" index.py
-
-# 建立 DMG 安裝檔
-mkdir -p dmg_temp
-cp -R dist/EdgeTTS.app dmg_temp/
-ln -s /Applications dmg_temp/Applications
-hdiutil create -volname "EdgeTTS" -srcfolder dmg_temp -ov -format UDZO EdgeTTS.dmg
-rm -rf dmg_temp
-```
