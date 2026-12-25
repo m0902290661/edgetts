@@ -22,9 +22,16 @@ Mia: I know. Let's hope he approves our budget this time.
 Leo: Question. What does 'bean counter' mean? A. Kitchen helper. B. Penny-pinching accountant. C. Farmer.
 ```
 
+效果可見dialogue.mp3
+
 > **格式說明**：每行開頭的角色名稱（如 `Leo:`、`Mia:`）需與介面下方設定的「角色 1」與「角色 2」名稱一致，程式才能正確分配對應的語音模型。
 
-## 安裝與執行
+
+## 檔案下載
+請至Releases頁面下載最新版本，目前只提供Mac os14以上設備。
+
+
+## 開源檔案安裝與執行
 
 ### 1. 安裝相依套件
 
